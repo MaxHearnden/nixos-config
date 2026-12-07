@@ -17,11 +17,6 @@
         "riscv64-linux"
       ];
     };
-    initrd = {
-      systemd = {
-        enable = true;
-      };
-    };
     kernel = {
       sysctl = {
         "net.core.fb_tunnels_only_for_init_net" = 2;
@@ -225,6 +220,7 @@
     "1password"
     "1password-cli"
     "discord"
+    "discord-unwrapped"
     "dwarf-fortress"
     "steam"
     "steamcmd"
@@ -1024,7 +1020,7 @@
           keepassxc
           ldns
           ldns.examples
-          libreoffice-fresh
+          libreoffice
           lshw
           lsof
           man-pages-posix
@@ -1063,7 +1059,6 @@
           ripgrep
           rustup
           shellcheck
-          sidequest
           inputs.nixpkgs-unstable.legacyPackages.x86_64-linux.signal-desktop
           simple-http-server
           simutrans

@@ -398,7 +398,7 @@ in
         }
       '';
       package = pkgs.caddy.withPlugins {
-        hash = "sha256-gfN1pGUq2HPfKfw073yC3PR+2UHytI9QaqenHP3YIPE=";
+        hash = "sha256-ncRV9FTSfK1LTKUQv1JawIOzY7IoPTCiHOUGRX4iZrY=";
         plugins = [ "github.com/caddy-dns/rfc2136@v1.0.0" ];
       };
       virtualHosts."pc.int.zandoodle.me.uk".extraConfig = ''

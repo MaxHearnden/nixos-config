@@ -521,7 +521,7 @@ in
         }
       '';
       package = pkgs.caddy.withPlugins {
-        hash = "sha256-kRg50aYT4hT9C2Yceztl8Q36qgCqFf2gyZOx9cMpass=";
+        hash = "sha256-4nPcY5IhFOgx7pLAOGIcQ/dPQdvHZf3Xb6W/Df2JtXs=";
         plugins = [
           "github.com/caddy-dns/rfc2136@v1.0.0"
           "github.com/mholt/caddy-events-exec@v0.1.0"
@@ -673,7 +673,6 @@ in
           DISABLE_GIT_HOOKS = true;
         };
         server = {
-          DOMAIN = "workstation.zandoodle.me.uk";
           HTTP_ADDR = "/run/gitea/gitea.sock";
           PROTOCOL = "http+unix";
           ROOT_URL = "https://gitea.workstation.zandoodle.me.uk";
