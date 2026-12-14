@@ -25,11 +25,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1797085842,
-        "narHash": "sha256-xUxuiKxhBLD6m3G5U16rNjyWm0FUcq23cB2FYwXwhO0=",
+        "lastModified": 1797166764,
+        "narHash": "sha256-0aHsI/PYo6FYbxOTLnQo1D4IP6VexYAMXT8Jwk2AK3s=",
         "owner": "Infinidoge",
         "repo": "nix-minecraft",
-        "rev": "5c7979ce3338811a7ddbb502bac404da83d1db78",
+        "rev": "240e0ff4dbdd8f4ad07b24b1e48e6779fafb1aea",
         "type": "github"
       },
       "original": {
@@ -119,11 +119,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797018954,
-        "narHash": "sha256-gR9kmCEwkWRKSap71ixPhZs3+AbmD85uRvIoGMUiQXE=",
+        "lastModified": 1797185304,
+        "narHash": "sha256-Oiwwl86TFs67WO2W0cfjo45+mGiZmSmgxvpmW1Fdrm0=",
         "owner": "opensteno",
         "repo": "plover-flake",
-        "rev": "3e1b5840bf6188a73dabf25b18d0ecf98d2456a4",
+        "rev": "a542be034fad640b9c9031825c88ee4215e84dcf",
         "type": "github"
       },
       "original": {
@@ -248,11 +248,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797085304,
-        "narHash": "sha256-610q1xEx3qhA7zS9fHoA6fFZYQXsH7Z+xQqKq8WFIiw=",
+        "lastModified": 1797165976,
+        "narHash": "sha256-8lC7A23r1oMKDmWSPeJM7HB/zIAYG+CRub7gHt1gcNw=",
         "owner": "nix-community",
         "repo": "nix-vscode-extensions",
-        "rev": "7ad8230bdaaf3d3b832006b679c01c127a4754df",
+        "rev": "f3bbb9a85e4e179dd293f8be57fa9aef230151cf",
         "type": "github"
       },
       "original": {
