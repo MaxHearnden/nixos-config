@@ -80,13 +80,10 @@
       "xdg/neomutt/neomuttrc".text = ''
         source ${pkgs.neomutt}/etc/neomuttrc
         set imap_user = max@zandoodle.me.uk
-        set imap_pass = `op read -n op://Private/5lnrtyp6srjblkeczdaipaltxa/password`
         set spool_file = imaps://max@zandoodle.me.uk@imap.zandoodle.me.uk
         set imap_check_subscribed = yes
         set edit_headers = yes
         set smtp_url = smtps://max@zandoodle.me.uk@smtp.zandoodle.me.uk
-        set imap_pass = `op read -n op://Private/5lnrtyp6srjblkeczdaipaltxa/password`
-        set smtp_pass = `op read -n op://Private/5lnrtyp6srjblkeczdaipaltxa/password`
 
         set header_cache = ~/.cache/neomutt/cache/
         set message_cachedir = ~/.cache/neomutt/cache/
