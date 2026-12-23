@@ -3,7 +3,7 @@
 {
   boot = {
     extraModprobeConfig = "options iwlwifi 11n_disable=1";
-    kernelPackages = lib.mkForce pkgs.linuxPackages;
+    kernelPackages = lib.mkForce pkgs.linuxPackages_7_3;
   };
   hardware = {
     graphics.extraPackages = [ pkgs.intel-media-driver pkgs.nvidia-vaapi-driver ];

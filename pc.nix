@@ -12,7 +12,7 @@ in
     ./zone.nix
   ];
   boot = {
-    kernelPackages = lib.mkForce pkgs.linuxPackages;
+    kernelPackages = lib.mkForce pkgs.linuxPackages_7_3;
     kernelParams = [
       "console=ttyS0,115200"
       "console=tty0"
