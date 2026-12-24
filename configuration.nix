@@ -408,7 +408,7 @@
         CanonicalizeHostname no
 
         Host *
-        CanonicalDomains zandoodle.me.uk int.zandoodle.me.uk
+        CanonicalDomains int.zandoodle.me.uk
         CanonicalizeFallbackLocal no
         CanonicalizeHostname yes
         CanonicalizePermittedCNAMEs *.zandoodle.me.uk:*.zandoodle.me.uk
